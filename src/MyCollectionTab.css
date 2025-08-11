@@ -1,0 +1,52 @@
+.collection-tab-container {
+  padding: 20px;
+}
+
+.collection-heading {
+  text-align: center;
+  color: #2b2d42;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.collection-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.collection-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.06);
+  transition: background-color 0.2s ease;
+  cursor: grab;
+}
+
+.collection-item:active {
+  cursor: grabbing;
+  background-color: #f1f1f1;
+}
+
+.collection-info {
+  display: flex;
+  align-items: center;
+}
+
+.collection-img {
+  width: 50px;
+  height: 50px;
+  margin-right: 12px;
+}
+
+.collection-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
